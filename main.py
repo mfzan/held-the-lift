@@ -9,9 +9,11 @@ explaining the joke; the reversal is the punchline.
 
 import os
 
+# Tightened after a second read: "10 mins" and "on 4" are how someone
+# actually texts this, and the shorter run-up lands the flip faster.
 LINE = (
-    "Sorry, running ten minutes late — I held the lift for Mrs. Patel "
-    "on the fourth floor, and she held it for everyone she's ever met."
+    "Sorry, 10 mins late — I held the lift for Mrs. Patel on 4, "
+    "and she held it for everyone she's ever met."
 )
 
 
